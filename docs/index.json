@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "name": "墨笺插件市场",
+  "plugins": [
+    {
+      "apiVersion": 3,
+      "id": "yeyu.batch-format",
+      "name": "批量格式化",
+      "version": "1.0.0",
+      "description": "整理标题与块间空行，并对齐 Markdown 表格。支持全文和多个文件，写回之前逐份预览。",
+      "author": "页屿",
+      "license": "MIT",
+      "sha256": "e51df350e60e484f955f7a2e413c883bb437ca9b892dd4a833fe3669e248c430",
+      "download": "packages/yeyu.batch-format-e51df350e60e484f955f7a2e413c883bb437ca9b892dd4a833fe3669e248c430.yeyu-plugin.json"
+    },
+    {
+      "apiVersion": 1,
+      "id": "yeyu.chinese-typography",
+      "name": "中文排版",
+      "version": "1.0.0",
+      "description": "给正文里的中文与连续英文、数字补空格。保留代码、公式、链接、图片、标签、YAML 与原有换行。",
+      "author": "页屿",
+      "license": "MIT",
+      "sha256": "81d1d6db6501cf21466ec258a9d72b8a77fe75a0e2a8b5f3be837465cb1941b0",
+      "download": "packages/yeyu.chinese-typography-81d1d6db6501cf21466ec258a9d72b8a77fe75a0e2a8b5f3be837465cb1941b0.yeyu-plugin.json"
+    },
+    {
+      "apiVersion": 1,
+      "id": "yeyu.document-toc",
+      "name": "文档目录",
+      "version": "1.0.0",
+      "description": "把章节大纲写进 Markdown，生成可点击的层级目录。标题调整后可以重新生成，也可以只移除插件生成的目录。",
+      "author": "页屿",
+      "license": "MIT",
+      "sha256": "33d47f50fafa1e9c640e1f16862d569b1dddbdd214b3dddc4928c04f7fb1bf2f",
+      "download": "packages/yeyu.document-toc-33d47f50fafa1e9c640e1f16862d569b1dddbdd214b3dddc4928c04f7fb1bf2f.yeyu-plugin.json"
+    },
+    {
+      "apiVersion": 3,
+      "id": "yeyu.image-organizer",
+      "name": "图片整理",
+      "version": "1.0.0",
+      "description": "收拢本文引用的本地图片，按内容去重并更新为相对路径。复制前预览修改，并列出无法读取的图片。",
+      "author": "页屿",
+      "license": "MIT",
+      "sha256": "1710eb0b9c22f987d676255f284d3a2def691c43766c53d01c3c485d52396223",
+      "download": "packages/yeyu.image-organizer-1710eb0b9c22f987d676255f284d3a2def691c43766c53d01c3c485d52396223.yeyu-plugin.json"
+    },
+    {
+      "apiVersion": 2,
+      "id": "yeyu.spreadsheet-tools",
+      "name": "表格转换",
+      "version": "1.0.0",
+      "description": "把 Excel 或 Numbers 复制的单元格、CSV 转成 Markdown 表格，也可导回 CSV。支持引号、空单元格、管道符与单元格换行。",
+      "author": "页屿",
+      "license": "MIT",
+      "sha256": "db7c27702c01255e234dc7d3ef9d430999f9a72a6a509d0edbc9dc77cd217a0b",
+      "download": "packages/yeyu.spreadsheet-tools-db7c27702c01255e234dc7d3ef9d430999f9a72a6a509d0edbc9dc77cd217a0b.yeyu-plugin.json"
+    },
+    {
+      "apiVersion": 1,
+      "id": "yeyu.table-layout",
+      "name": "表格排版",
+      "version": "1.0.0",
+      "description": "对齐 Markdown 表格源码中的各列，支持中文和转义竖线，保留列对齐方式、单元格内容及行尾。",
+      "author": "页屿",
+      "license": "MIT",
+      "sha256": "07526b997f5941f842ad235c1766cc355f2839f1539d1b19fa9f41b9d790cd57",
+      "download": "packages/yeyu.table-layout-07526b997f5941f842ad235c1766cc355f2839f1539d1b19fa9f41b9d790cd57.yeyu-plugin.json"
+    },
+    {
+      "apiVersion": 1,
+      "id": "yeyu.heading-levels",
+      "name": "标题层级",
+      "version": "1.0.0",
+      "description": "批量升一级或降一级 # 标题，适合移动和合并章节。保留代码块、YAML 和原有换行符。",
+      "author": "页屿",
+      "license": "MIT",
+      "sha256": "c999fb17e091c32c2c08c0e6e2c2b6672d286711e7699d54c1f1f5437bac251a",
+      "download": "packages/yeyu.heading-levels-c999fb17e091c32c2c08c0e6e2c2b6672d286711e7699d54c1f1f5437bac251a.yeyu-plugin.json"
+    },
+    {
+      "apiVersion": 4,
+      "id": "yeyu.opencode",
+      "name": "OpenCode 工作区接入",
+      "version": "1.0.0",
+      "description": "在桌面端生成当前工作区的 OpenCode MCP 配置。OpenCode 可以搜索和读取 Markdown、查看选区，并向页屿提交待审修改。",
+      "author": "页屿",
+      "license": "MIT",
+      "sha256": "7e5c8505d1ba9f6e095fdcf822dbdb4b89575bcd0557f61ad58eb46bd3e4294f",
+      "download": "packages/yeyu.opencode-7e5c8505d1ba9f6e095fdcf822dbdb4b89575bcd0557f61ad58eb46bd3e4294f.yeyu-plugin.json"
+    },
+    {
+      "apiVersion": 1,
+      "id": "yeyu.task-list",
+      "name": "任务清单",
+      "version": "1.0.0",
+      "description": "把选中的文字或列表整理成待办，批量完成或重置 Markdown 任务。保留代码块和原有换行符。",
+      "author": "页屿",
+      "license": "MIT",
+      "sha256": "a87ea61120f08571ec547dc5a4b27b06675b414188465c4f8d19963ef07b3770",
+      "download": "packages/yeyu.task-list-a87ea61120f08571ec547dc5a4b27b06675b414188465c4f8d19963ef07b3770.yeyu-plugin.json"
+    },
+    {
+      "apiVersion": 1,
+      "id": "yeyu.trim-lines",
+      "name": "清理行尾空白",
+      "version": "1.0.0",
+      "description": "清理每一行末尾的空格和 Tab，保留原有换行符。清理也会移除 Markdown 的双空格硬换行。",
+      "author": "页屿",
+      "license": "MIT",
+      "sha256": "d15e134c9ec2d3ed5af6142fbe92001e6ec4048e3baf0e4558e623d9accdfeb0",
+      "download": "packages/yeyu.trim-lines-d15e134c9ec2d3ed5af6142fbe92001e6ec4048e3baf0e4558e623d9accdfeb0.yeyu-plugin.json"
+    }
+  ]
+}

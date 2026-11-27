@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="发现并下载墨笺 Markdown 的开源插件。">
+    <title>墨笺插件市场</title>
+    <link rel="icon" href="inkletter.png">
+    <link rel="stylesheet" href="market.css">
+    <script type="module" src="market.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-content">
+        <a class="brand" href="./"><img src="inkletter.png" alt="" width="38" height="38">墨笺 Markdown</a>
+        <nav aria-label="项目链接">
+          <a href="https://github.com/Lw5959/inkletter-markdown/releases/latest">下载应用</a>
+          <a href="https://github.com/Lw5959/inkletter-plugin-market">开源仓库</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="intro">
+        <h1>插件市场</h1>
+        <p>安装插件来整理文档、处理表格和扩展写作流程。</p>
+        <div class="source">
+          <button id="copy-source" type="button">复制市场源</button>
+          <a id="source" href="index.json">目录 JSON</a>
+          <span id="copy-status" role="status"></span>
+        </div>
+      </section>
+      <section class="catalog-section" aria-label="插件目录">
+        <div class="tools">
+          <input id="search" type="search" aria-label="搜索插件" placeholder="搜索插件">
+          <p id="count" aria-live="polite"></p>
+        </div>
+        <p id="status" role="status">正在载入插件目录…</p>
+        <button id="retry" type="button" hidden>重试</button>
+        <div id="catalog" class="catalog"></div>
+      </section>
+    </main>
+  </body>
+</html>

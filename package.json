@@ -1,0 +1,10 @@
+{
+  "name": "inkletter-plugin-market",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.33.3",
+  "scripts": {
+    "plugin:market": "node scripts/build-plugin-market.mjs",
+    "plugin:pack": "node scripts/package-plugin.mjs"
+  }
+}
